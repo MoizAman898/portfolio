@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Moiz Aman — Agentic AI Engineer</title>
+<meta name="claude:search" content="Portfolio site of Moiz Aman, an agentic AI engineer in Lahore. Shows AI receptionists, WhatsApp lead agents, voice agents, RAG assistants and e-commerce support agents, with a clickable simulated chat demo and a contact form. Also known as an AI automation freelancer landing page.">
+<meta name="description" content="Agentic AI engineer building AI receptionists, WhatsApp agents, voice agents and RAG assistants for businesses.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500&family=Plus+Jakarta+Sans:wght@700;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f8fafc;--card:#fff;--ink:#0f172a;--mute:#52607a;--line:#e2e8f0;--brand:#2563eb;--brandh:#1e40af;--soft:#eff6ff;--ok:#059669;--code:#0f172a;--codet:#e2e8f0;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0b1220;--card:#111a2e;--ink:#e8eefc;--mute:#9aa8c4;--line:#22304d;--brand:#5b8cff;--brandh:#8aadff;--soft:#16264a;--ok:#34d399;--code:#060b16}}
+:root[data-theme="dark"]{--bg:#0b1220;--card:#111a2e;--ink:#e8eefc;--mute:#9aa8c4;--line:#22304d;--brand:#5b8cff;--brandh:#8aadff;--soft:#16264a;--ok:#34d399;--code:#060b16}
+html{scroll-behavior:smooth;scroll-padding-top:calc(72px + env(safe-area-inset-top,0px))}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif}
+h1,h2,h3{font-family:'Plus Jakarta Sans',Inter,sans-serif;line-height:1.15;margin:0}
+a{color:inherit;text-decoration:none}
+.w{max-width:1120px;margin:0 auto;padding:0 20px}
+.mono{font-family:'JetBrains Mono',monospace;font-size:12px;letter-spacing:.04em;text-transform:uppercase}
+header{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:64px;gap:12px}
+.logo{display:flex;align-items:center;gap:10px;font-weight:700}
+.logo i{width:34px;height:34px;border-radius:10px;background:var(--brand);color:#fff;display:grid;place-items:center;font:800 16px 'Plus Jakarta Sans'}
+.nav nav{display:flex;gap:22px;font-size:14px;color:var(--mute)}
+.nav nav a:hover{color:var(--ink)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;background:var(--brand);color:#fff;font-weight:600;font-size:15px;padding:12px 20px;border-radius:12px;border:0;cursor:pointer}
+.btn:hover{background:var(--brandh)}
+.btn.o{background:var(--card);color:var(--ink);border:1px solid var(--line)}
+.btn.s{padding:9px 14px;font-size:14px}
+.dot{width:8px;height:8px;border-radius:50%;background:var(--ok);display:inline-block;margin-right:6px}
+.hero{padding:72px 0 56px;border-bottom:1px solid var(--line);background:radial-gradient(circle at 80% 0,var(--soft),transparent 55%)}
+.pill{display:inline-block;padding:6px 14px;border-radius:99px;background:var(--soft);color:var(--brand);border:1px solid var(--line)}
+h1{font-size:clamp(32px,5.4vw,56px);font-weight:800;letter-spacing:-.02em;margin:20px 0 18px;max-width:880px}
+h1 em{font-style:normal;color:var(--brand)}
+.lead{font-size:clamp(17px,2vw,20px);color:var(--mute);max-width:720px;margin:0 0 28px}
+.row{display:flex;gap:12px;flex-wrap:wrap}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px;margin-top:44px}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px}
+.stat b{display:block;font:800 22px 'Plus Jakarta Sans'}
+.stat span{color:var(--mute);font-size:14px}
+section{padding:72px 0}
+.alt{background:var(--card);border-block:1px solid var(--line)}
+.tag{color:var(--brand)}
+h2{font-size:clamp(26px,3.6vw,38px);font-weight:800;margin:8px 0 10px;letter-spacing:-.01em}
+.sub{color:var(--mute);max-width:660px;margin:0 0 32px}
+.grid{display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(280px,1fr))}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:24px;display:flex;flex-direction:column;gap:10px}
+.card:hover{border-color:var(--brand)}
+.card h3{font-size:19px}
+.card p{margin:0;color:var(--mute);font-size:15px}
+.chips{display:flex;gap:6px;flex-wrap:wrap;margin-top:auto;padding-top:6px}
+.chip{font:500 11px 'JetBrains Mono',monospace;background:var(--bg);border:1px solid var(--line);color:var(--mute);padding:4px 9px;border-radius:8px}
+.st{font:500 11px 'JetBrains Mono',monospace;padding:4px 10px;border-radius:99px;border:1px solid var(--line);width:fit-content}
+.st.live{color:var(--ok)}.st.proto{color:var(--brand)}.st.arch{color:#b45309}
+.cf{display:flex;justify-content:space-between;align-items:center;border-top:1px solid var(--line);padding-top:12px;margin-top:6px;font-size:14px;font-weight:600}
+.cf a,.cf button{color:var(--brand);background:none;border:0;font:inherit;cursor:pointer;padding:0}
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:24px}
+.tab{background:var(--card);border:1px solid var(--line);color:var(--mute);font:600 14px Inter;padding:8px 16px;border-radius:12px;cursor:pointer}
+.tab[aria-pressed=true]{background:var(--brand);border-color:var(--brand);color:#fff}
+.demo{display:grid;gap:28px;grid-template-columns:5fr 7fr;align-items:start}
+.seg{display:grid;grid-template-columns:1fr 1fr;gap:4px;background:var(--bg);border:1px solid var(--line);padding:4px;border-radius:12px;margin:18px 0 10px}
+.seg button{border:0;background:none;color:var(--mute);font:600 13px Inter;padding:9px;border-radius:9px;cursor:pointer}
+.seg button[aria-pressed=true]{background:var(--brand);color:#fff}
+.pre{display:block;width:100%;text-align:left;background:var(--bg);border:1px solid var(--line);color:var(--ink);padding:11px 14px;border-radius:12px;margin-top:8px;font:500 14px Inter;cursor:pointer}
+.pre:hover{border-color:var(--brand)}
+.db{background:var(--code);color:var(--codet);border-radius:16px;padding:16px;margin-top:18px}
+.db .rows{display:grid;gap:8px;margin-top:10px;font:12px 'JetBrains Mono',monospace}
+.db .r{display:flex;justify-content:space-between;gap:10px;background:rgba(255,255,255,.06);padding:9px 12px;border-radius:10px}
+.db .r.new{outline:1px solid #34d399}
+.db small{color:#94a3b8;display:block}
+.chat{background:var(--bg);border:1px solid var(--line);border-radius:18px;height:520px;display:flex;flex-direction:column;overflow:hidden}
+.ch{background:var(--card);padding:14px 18px;border-bottom:1px solid var(--line);display:flex;justify-content:space-between;align-items:center;gap:10px}
+.ch b{font-family:'Plus Jakarta Sans'}
+.msgs{flex:1;overflow-y:auto;padding:16px;display:flex;flex-direction:column;gap:12px}
+.m{max-width:86%;padding:10px 14px;border-radius:16px;font-size:14.5px;background:var(--card);border:1px solid var(--line)}
+.m.u{align-self:flex-end;background:var(--brand);color:#fff;border-color:var(--brand)}
+.tool{display:block;font:500 11px 'JetBrains Mono',monospace;color:var(--ok);margin-bottom:6px}
+.cin{display:flex;gap:8px;padding:12px;background:var(--card);border-top:1px solid var(--line)}
+input,select,textarea{width:100%;font:15px Inter;background:var(--bg);color:var(--ink);border:1px solid var(--line);border-radius:12px;padding:11px 14px}
+input:focus,select:focus,textarea:focus{outline:2px solid var(--brand);outline-offset:0}
+.steps{counter-reset:s}.steps .card::before{counter-increment:s;content:"0" counter(s);font:700 12px 'JetBrains Mono',monospace;color:var(--brand)}
+.fg{display:grid;gap:14px;grid-template-columns:1fr 1fr}
+label{font-size:12px;font-weight:600;text-transform:uppercase;letter-spacing:.05em;display:block;margin-bottom:6px}
+.contact{display:grid;gap:32px;grid-template-columns:5fr 7fr;align-items:start}
+.cl{display:flex;justify-content:space-between;align-items:center;gap:10px;background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:12px 14px;margin-top:10px;font-size:14px}
+dialog{border:1px solid var(--line);border-radius:20px;background:var(--card);color:var(--ink);max-width:560px;width:calc(100% - 32px);padding:26px}
+dialog::backdrop{background:rgba(2,6,23,.6)}
+dialog .fl{background:var(--code);color:var(--codet);font:12px/1.6 'JetBrains Mono',monospace;border-radius:12px;padding:12px;margin:12px 0}
+dialog ul{padding-left:18px;color:var(--mute);font-size:14px}
+footer{padding:32px 0;border-top:1px solid var(--line);color:var(--mute);font-size:14px}
+footer .w{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
+.note{font-size:12px;color:var(--mute);margin-top:10px}
+@media(max-width:860px){.nav nav{display:none}.demo,.contact,.fg{grid-template-columns:1fr}.hero{padding-top:48px}section{padding:52px 0}}
+</style>
+</head>
+<body>
+<header><div class="w nav">
+  <a href="#" class="logo"><i>M</i><span>Moiz Aman</span></a>
+  <nav><a href="#services">Services</a><a href="#demo">Live Demo</a><a href="#projects">Projects</a><a href="#process">Process</a><a href="#stack">Stack</a></nav>
+  <a href="#contact" class="btn s">Free Workflow Audit</a>
+</div></header>
+
+<div class="hero"><div class="w">
+  <span class="pill mono"><span class="dot"></span>Taking on new AI agent projects</span>
+  <h1>I build AI agents that <em>answer customers, book leads</em> and cut manual work.</h1>
+  <p class="lead">Agentic AI engineer from Lahore. I design, build and deploy AI receptionists, WhatsApp lead agents, voice agents and RAG assistants that plug into your database, calendar and CRM.</p>
+  <div class="row"><a href="#contact" class="btn">Discuss your workflow →</a><a href="#demo" class="btn o">Try the demo</a></div>
+  <div class="stats">
+    <div class="stat"><b>24/7</b><span>Replies, even after hours</span></div>
+    <div class="stat"><b>Tool-calling</b><span>Real actions: book, look up, log</span></div>
+    <div class="stat"><b>Your data</b><span>Grounded in your docs and policies</span></div>
+    <div class="stat"><b>MVP in weeks</b><span>Then hardened for production</span></div>
+  </div>
+</div></div>
+
+<section id="services"><div class="w">
+  <span class="mono tag">What I build</span><h2>AI systems that do actual work</h2>
+  <p class="sub">A contact form waits for you. An agent answers, qualifies and acts, right when the visitor is interested.</p>
+  <div class="grid">
+    <div class="card"><h3>AI Receptionists &amp; Booking</h3><p>Website and chat agents that answer FAQs, check availability and write bookings to your calendar or database.</p><div class="chips"><span class="chip">Tool calling</span><span class="chip">Session memory</span></div></div>
+    <div class="card"><h3>WhatsApp &amp; Instagram Agents</h3><p>Instant replies where your customers already message you. Qualify budget and timeline, then hand hot leads to your team.</p><div class="chips"><span class="chip">Webhooks</span><span class="chip">Lead scoring</span></div></div>
+    <div class="card"><h3>Voice AI Agents</h3><p>Low-latency agents that answer or place calls, qualify intent, book slots and push summaries to your CRM.</p><div class="chips"><span class="chip">Speech APIs</span><span class="chip">Calendar sync</span></div></div>
+    <div class="card"><h3>RAG Knowledge Assistants</h3><p>Answers from your own PDFs, SOPs and catalogs, with sources shown so your team can verify.</p><div class="chips"><span class="chip">Vector search</span><span class="chip">Citations</span></div></div>
+    <div class="card"><h3>E-Commerce Support Agents</h3><p>Shopify-ready assistants for stock, sizing, shipping and returns that guide visitors toward checkout.</p><div class="chips"><span class="chip">Catalog APIs</span><span class="chip">Policy-aware</span></div></div>
+    <div class="card"><h3>Outreach &amp; Research Automation</h3><p>Multi-agent pipelines that research prospects and draft personalized outreach from a plain lead list.</p><div class="chips"><span class="chip">Multi-agent</span><span class="chip">CSV pipeline</span></div></div>
+  </div>
+</div></section>
+
+<section id="demo" class="alt"><div class="w"><div class="demo">
+  <div>
+    <span class="mono tag">Interactive sandbox</span><h2>Try an agent right here</h2>
+    <p class="sub" style="margin-bottom:0">A scripted preview of how an agent calls tools and writes to a database. Real client builds run on live LLMs and real systems.</p>
+    <div class="seg"><button id="m1" aria-pressed="true">Clinic Receptionist</button><button id="m2" aria-pressed="false">Store &amp; Leads</button></div>
+    <div id="presets"></div>
+    <div class="db"><div class="mono" id="dbt" style="color:#34d399">Bookings database</div><div class="rows" id="dbr"></div></div>
+  </div>
+  <div class="chat">
+    <div class="ch"><div><b id="ct">Apex Studio — AI Receptionist</b><div class="mono" style="color:var(--ok);font-size:11px"><span class="dot"></span>online · tool-calling</div></div><button class="btn o s" id="rst">Reset</button></div>
+    <div class="msgs" id="msgs" aria-live="polite"></div>
+    <form class="cin" id="cf"><input id="ci" autocomplete="off" placeholder="Type a message…" aria-label="Message"><button class="btn s" type="submit">Send</button></form>
+  </div>
+</div></div></section>
+
+<section id="projects"><div class="w">
+  <span class="mono tag">Selected work</span><h2>Builds, each labeled by stage</h2>
+  <p class="sub">I label every project honestly: working prototype or architecture. Click "Details" for the problem, flow and impact.</p>
+  <div class="tabs" id="tabs">
+    <button class="tab" data-f="all" aria-pressed="true">All</button>
+    <button class="tab" data-f="cust" aria-pressed="false">Customer agents</button>
+    <button class="tab" data-f="sales" aria-pressed="false">Sales &amp; research</button>
+    <button class="tab" data-f="ops" aria-pressed="false">Operations</button>
+  </div>
+  <div class="grid" id="pg"></div>
+  <p class="note">More code on <a href="https://github.com/MoizAman898" target="_blank" rel="noopener" style="color:var(--brand)">GitHub</a>.</p>
+</div></section>
+
+<section id="process" class="alt"><div class="w">
+  <span class="mono tag">How I work</span><h2>From bottleneck to working system</h2>
+  <p class="sub">Four clear steps, no vague consulting decks.</p>
+  <div class="grid steps">
+    <div class="card"><h3>Audit</h3><p>Find where leads leak or hours get burned on repetitive work.</p></div>
+    <div class="card"><h3>Design</h3><p>Map data sources, tools, guardrails and integrations before coding.</p></div>
+    <div class="card"><h3>Build &amp; test</h3><p>Develop the agent and test real prompts, edge cases and failure modes.</p></div>
+    <div class="card"><h3>Deploy &amp; hand over</h3><p>Cloud deployment, documentation and a walkthrough so your team owns it.</p></div>
+  </div>
+</div></section>
+
+<section id="stack"><div class="w">
+  <span class="mono tag">Stack</span><h2>Tools I build with</h2>
+  <p class="sub">Production AI needs clean data, reliable tool calls and solid deployment, not just a prompt.</p>
+  <div class="grid">
+    <div class="card"><h3>Agents &amp; retrieval</h3><div class="chips"><span class="chip">Multi-agent orchestration</span><span class="chip">Function calling</span><span class="chip">MCP</span><span class="chip">RAG</span><span class="chip">Embeddings</span><span class="chip">Structured outputs</span></div></div>
+    <div class="card"><h3>Backend &amp; data</h3><div class="chips"><span class="chip">Python</span><span class="chip">FastAPI</span><span class="chip">REST</span><span class="chip">SQLite</span><span class="chip">FAISS / Chroma / Qdrant</span></div></div>
+    <div class="card"><h3>Frontend &amp; deploy</h3><div class="chips"><span class="chip">Responsive web apps</span><span class="chip">Shopify widgets</span><span class="chip">Railway / cloud</span><span class="chip">Git &amp; GitHub</span><span class="chip">Webhooks &amp; CRM</span></div></div>
+  </div>
+</div></section>
+
+<section id="contact" class="alt"><div class="w"><div class="contact">
+  <div>
+    <span class="mono tag">Get in touch</span><h2>Ready to automate a workflow?</h2>
+    <p class="sub">Share your website or describe a repetitive process. I will send back a clear technical recommendation.</p>
+    <div class="cl"><span>moizaman898@gmail.com</span><button class="btn o s" id="cp">Copy</button></div>
+    <a class="cl" href="https://www.linkedin.com/in/moiz-aman" target="_blank" rel="noopener"><span>linkedin.com/in/moiz-aman</span><span>↗</span></a>
+    <a class="cl" href="https://github.com/MoizAman898" target="_blank" rel="noopener"><span>github.com/MoizAman898</span><span>↗</span></a>
+    <div class="cl"><span>Lahore, Pakistan · working with clients worldwide</span></div>
+  </div>
+  <div class="card">
+    <h3 style="font-size:22px">Request a free workflow audit</h3>
+    <form id="af" style="display:grid;gap:14px;margin-top:8px">
+      <div class="fg"><div><label for="n">Name *</label><input id="n" required></div><div><label for="e">Work email *</label><input id="e" type="email" required></div></div>
+      <div class="fg"><div><label for="w">Website</label><input id="w" type="url" placeholder="https://"></div>
+      <div><label for="s">What to automate</label><select id="s"><option>Website AI Receptionist / Booking</option><option>WhatsApp &amp; Instagram Lead Agent</option><option>Voice AI Agent</option><option>RAG Knowledge Assistant</option><option>E-Commerce Support Agent</option><option>Outreach &amp; Research Automation</option><option>Custom workflow</option></select></div></div>
+      <div><label for="d">Details *</label><textarea id="d" rows="4" required placeholder="Where do leads get stuck? What takes your team the most time?"></textarea></div>
+      <button class="btn" type="submit">Open email with my request →</button>
+      <p class="note" style="margin:0">This opens your email app with the details pre-filled. Nothing is stored on this page.</p>
+    </form>
+  </div>
+</div></div></section>
+
+<footer><div class="w"><span>© 2026 Moiz Aman · Agentic AI Engineer</span><span><a href="https://www.linkedin.com/in/moiz-aman" target="_blank" rel="noopener">LinkedIn</a> · <a href="https://github.com/MoizAman898" target="_blank" rel="noopener">GitHub</a></span></div></footer>
+
+<dialog id="dlg"><span class="st proto" id="db1"></span><h3 id="dt" style="font-size:22px;margin:10px 0"></h3>
+<p style="margin:0 0 6px"><b>Problem:</b> <span id="dp" style="color:var(--mute)"></span></p>
+<p style="margin:0"><b>Impact:</b> <span id="di" style="color:var(--mute)"></span></p>
+<div class="fl" id="df"></div><ul id="dbl"></ul>
+<div class="row" style="justify-content:flex-end"><button class="btn o s" id="dc">Close</button><a class="btn s" href="#contact" id="dcta">Build something similar</a></div></dialog>
+
+<script>
+var P=[
+{k:'wa',c:'cust',st:['proto','Working prototype'],t:'WhatsApp & Instagram Lead Agent',p:'Leads on WhatsApp or DMs go cold when replies take hours.',d:'24/7 messaging agent that answers FAQs from your knowledge base, qualifies budget and timeline, and captures bookings.',tg:['Webhooks','Lead scoring','Knowledge base'],f:'Message webhook → FAQ retrieval → Qualification flow → Booking link / CRM',i:'Replies in seconds instead of hours, so fewer warm leads are lost.',b:['Connects to official WhatsApp / Instagram messaging APIs.','Answers from your own business documents.','Hands off hot leads with the full conversation.']},
+{k:'rc',c:'cust',st:['proto','Working prototype'],t:'AI Clinic & Salon Receptionist',p:'After-hours visitors only find a static contact form.',d:'Chat receptionist with session memory and SQLite tool calls to check slots, book, reschedule and cancel.',tg:['Tool calling','SQLite CRUD','Session memory'],f:'Visitor chat → Intent router → Availability check → Confirmed slot write',i:'Bookings captured around the clock with no front-desk effort off-hours.',b:['Remembers name and service within the conversation.','Deterministic database tool calls, not guessed answers.','Guardrails against inventing prices or policies.'],cta:'#demo'},
+{k:'sh',c:'cust',st:['proto','Working prototype'],t:'Shopify Customer Support Agent',p:'Shoppers ask about stock, delivery and returns, and support can\u2019t reply instantly.',d:'Chat widget and support agent for a Pakistani watch retailer, answering product and policy questions from store data.',tg:['Shopify','Chat widget','Policy-aware'],f:'Shopper question → Intent router → Catalog & policy lookup → Grounded answer',i:'Fewer repetitive tickets and faster answers during buying decisions.',b:['Embeds into a Shopify storefront.','Answers from catalog and store policies.','Escalates to a human when unsure.']},
+{k:'vo',c:'cust',st:['arch','Architecture + prototype'],t:'Voice AI Qualification & Booking Agent',p:'Missed calls and slow callbacks lose high-ticket customers.',d:'Low-latency voice agent for inbound and outbound calls that qualifies intent, checks the calendar and logs summaries.',tg:['Voice APIs','Calendar','CRM webhook'],f:'Call trigger → Speech-to-text → Qualification agent → Calendar booking + CRM summary',i:'Faster speed-to-lead, with every call summarised in your CRM.',b:['Handles interruptions and FAQs naturally.','Books slots directly into your calendar.','Pushes transcripts and lead status to your CRM.']},
+{k:'co',c:'sales',st:['proto','Working prototype'],t:'AI Cold Outreach Engine',p:'Writing tailored cold emails for hundreds of leads takes days.',d:'Reads CSV/Excel lead lists, maps business variables, writes personalized copy per prospect and tracks batch delivery.',tg:['LLMs','Python','CSV pipeline'],f:'CSV upload → Field validation → Per-lead LLM copy → Batch send queue',i:'Campaign prep drops from days to hours while staying personalized.',b:['Parses and validates lead lists.','Individual hooks per prospect.','Tracks batch status in a dashboard.']},
+{k:'rs',c:'sales',st:['proto','Working prototype'],t:'Multi-Agent Prospect Research',p:'Reps spend 20+ minutes researching each prospect site.',d:'Agents crawl a target website, spot workflow gaps and produce a custom audit brief as structured JSON.',tg:['Multi-agent','Web extraction','JSON'],f:'Domain list → Scraper agent → Gap analyst agent → Audit brief',i:'Personalized briefs in minutes, ready for outreach or discovery calls.',b:['Inspects booking flows and service pages.','Finds likely bottlenecks by industry.','Exports CSV/JSON for your CRM.']},
+{k:'rg',c:'ops',st:['proto','Working prototype'],t:'RAG Knowledge & SOP Assistant',p:'Generic chatbots invent policies when asked about internal documents.',d:'Multi-PDF semantic search with citations, built to answer only from your documents.',tg:['Vector search','RAG','Citations'],f:'PDF ingestion → Chunking → Vector search → Citation-grounded answer',i:'Fewer repeated internal questions, with answers your team can verify.',b:['Overlapping chunks for better retrieval.','FAISS / Chroma indexes.','Says "not found" instead of guessing.']},
+{k:'ph',c:'ops',st:['proto','Working prototype'],t:'AI Product Hunter',p:'E-commerce product research is slow and guesswork-heavy.',d:'Scouting dashboard that scores demand signals, compares competitors and outputs launch briefs.',tg:['Multi-agent','Market data','Structured output'],f:'Niche query → Scouting agent → Competitor & demand scorer → Launch brief',i:'Product validation in minutes rather than days of browsing.',b:['Specialized scouting and scoring agents.','Pricing tiers and customer pain points.','Buyer personas and positioning angles.']},
+{k:'iv',c:'ops',st:['proto','Working prototype'],t:'Invoice & Back-Office Agent',p:'Keying invoices and receipts by hand causes costly errors.',d:'Extracts line items and totals from PDFs and images, validates them, and syncs clean records.',tg:['Vision / OCR','Validation','DB sync'],f:'Upload → Document parser → Schema & math validator → Database / accounting sync',i:'Removes most routine data entry and flags mismatches for review.',b:['Extracts vendor, dates, items and tax.','Flags duplicates and wrong totals.','Exports to databases, sheets or webhooks.']}
+];
+var $=function(i){return document.getElementById(i)};
+function esc(s){var d=document.createElement('div');d.textContent=s;return d.innerHTML}
+function drawP(f){$('pg').innerHTML=P.filter(function(x){return f==='all'||x.c===f}).map(function(x){
+ return '<article class="card"><span class="st '+x.st[0]+'">'+x.st[1]+'</span><h3>'+esc(x.t)+'</h3><p><b style="color:var(--ink)">Problem:</b> '+esc(x.p)+'</p><p>'+esc(x.d)+'</p><div class="chips">'+x.tg.map(function(t){return '<span class="chip">'+esc(t)+'</span>'}).join('')+'</div><div class="cf">'+(x.url?'<a href="'+x.url+'" target="_blank" rel="noopener">Open live app ↗</a>':(x.cta?'<a href="'+x.cta+'">Try demo ↑</a>':'<a href="#contact">Request a walkthrough</a>'))+'<button data-k="'+x.k+'">Details</button></div></article>'}).join('')}
+drawP('all');
+$('tabs').onclick=function(e){var b=e.target.closest('.tab');if(!b)return;document.querySelectorAll('.tab').forEach(function(t){t.setAttribute('aria-pressed',t===b)});drawP(b.dataset.f)};
+$('pg').onclick=function(e){var b=e.target.closest('button[data-k]');if(!b)return;var x=P.find(function(p){return p.k===b.dataset.k});
+ $('db1').className='st '+x.st[0];$('db1').textContent=x.st[1];$('dt').textContent=x.t;$('dp').textContent=x.p;$('di').textContent=x.i;$('df').textContent=x.f;
+ $('dbl').innerHTML=x.b.map(function(t){return '<li>'+esc(t)+'</li>'}).join('');$('dlg').showModal()};
+$('dc').onclick=function(){$('dlg').close()};$('dcta').onclick=function(){$('dlg').close()};
+$('dlg').onclick=function(e){if(e.target===$('dlg'))$('dlg').close()};
+
+/* Demo */
+var mode='r',pend=null;
+var M={r:{t:'Apex Studio — AI Receptionist',ph:'e.g. Book for Daniel tomorrow at 3 PM',g:'Hi! Welcome to <b>Apex Studio</b>. I can share services and prices, hours and policies, or book you in. How can I help?',dt:'Bookings database',row:['Sarah Jenkins','Strategy Consultation','Today · 4:30 PM'],pr:['What services do you offer and what are your prices?','I\u2019d like to book an appointment for tomorrow at 3 PM.','What are your business hours and cancellation policy?']},
+ s:{t:'Nova Store — Shopping & Lead Agent',ph:'Ask about stock, shipping or request a quote…',g:'Welcome to <b>Nova Store</b>! I can check stock, explain shipping and returns, or log a quote request. What are you looking for?',dt:'Captured leads CRM',row:['Marcus Vance','Ergonomic bundle · high intent','Qualified'],pr:['Do you have the Pro Ergonomic Desk Chair in stock?','What is your shipping time and 30-day return policy?','Save a bulk quote for Jordan (jordan@acme.io) for 5 units.']}};
+function rowH(a,n){return '<div class="r'+(n?' new':'')+'"><div>'+esc(a[0])+'<small>'+esc(a[1])+'</small></div><span style="color:#34d399">'+esc(a[2])+'</span></div>'}
+function add(who,h,tool){var d=document.createElement('div');d.className='m'+(who==='u'?' u':'');d.innerHTML=(tool?'<span class="tool">⚡ '+tool+'</span>':'')+h;$('msgs').appendChild(d);$('msgs').scrollTop=1e5}
+function setMode(m){mode=m;pend=null;var c=M[m];$('m1').setAttribute('aria-pressed',m==='r');$('m2').setAttribute('aria-pressed',m==='s');
+ $('ct').textContent=c.t;$('ci').placeholder=c.ph;$('dbt').textContent=c.dt;$('dbr').innerHTML=rowH(c.row);$('msgs').innerHTML='';add('b',c.g);
+ $('presets').innerHTML=c.pr.map(function(p){return '<button class="pre" type="button">'+esc(p)+'</button>'}).join('')}
+$('presets').onclick=function(e){var b=e.target.closest('.pre');if(b)send(b.textContent)};
+$('m1').onclick=function(){setMode('r')};$('m2').onclick=function(){setMode('s')};$('rst').onclick=function(){setMode(mode)};
+function getTime(t){var m=t.match(/(tomorrow|today)?\s*(?:at\s*)?(\d{1,2})(?::(\d{2}))?\s*(am|pm)/i);if(!m)return null;return (m[1]?m[1][0].toUpperCase()+m[1].slice(1).toLowerCase():'Tomorrow')+' · '+m[2]+':'+(m[3]||'00')+' '+m[4].toUpperCase()}
+function getName(t){var m=t.match(/\b(?:for|name is|i'm|i am)\s+([A-Za-z]+)/i);if(!m)return null;var n=m[1].toLowerCase();if(['tomorrow','today','a','an','the','my','me','tonight','monday','tuesday','wednesday','thursday','friday'].indexOf(n)>-1)return null;return n[0].toUpperCase()+n.slice(1)}
+function newRow(a){$('dbr').insertAdjacentHTML('afterbegin',rowH(a,1))}
+function reply(t){var l=t.toLowerCase(),T;
+ if(mode==='s'){
+  if(/@|quote|lead|bulk/.test(l)){var em=t.match(/[\w.+-]+@[\w-]+\.[\w.]+/),nm=getName(t)||(/jordan/i.test(t)?'Jordan':'New lead');newRow([nm,em?em[0]:'Quote request','CRM synced']);return ['create_crm_lead(pipeline="quotes")','Done. I logged <b>'+esc(nm)+'</b> in the CRM panel and queued a quote.']}
+  if(/ship|return|policy|deliver/.test(l))return ['search_store_policies()','<b>Shipping:</b> free 2-day tracked delivery over $100.<br><b>Returns:</b> 30 days, prepaid label, no restocking fee. <i>(Sample policy data.)</i>'];
+  if(/stock|chair|price|available|product/.test(l))return ['query_product_catalog(sku="ERG-PRO-01")','The <b>Pro Ergonomic Desk Chair</b> is <b>in stock (14 units)</b> at <b>$349</b>, or $295 each for 5+. Want me to save a quote?'];
+  return [null,'I can check stock, explain shipping and returns, or log a quote. Try one of the prompts on the left.']}
+ if(pend){var tm=getTime(t)||pend,nm2=getName(t)||(getTime(t)?'Guest':t.trim().split(/\s+/).slice(0,2).join(' ').replace(/[^\w ]/g,''))||'Guest';nm2=nm2.replace(/\b\w/g,function(c){return c.toUpperCase()});pend=null;newRow([nm2,'Consultation',tm]);return ['create_appointment(db="sqlite")','All set, <b>'+esc(nm2)+'</b>! You\u2019re booked for <b>'+esc(tm)+'</b>.']}
+ if(/book|appointment|schedule|slot|reserve/.test(l)){var tm2=getTime(t),n3=getName(t);
+  if(tm2&&n3){newRow([n3,'Consultation',tm2]);return ['create_appointment(db="sqlite")','Confirmed! <b>'+esc(n3)+'</b> is booked for <b>'+esc(tm2)+'</b>.']}
+  if(tm2){pend=tm2;return ['check_calendar_availability()','<b>'+esc(tm2)+'</b> is free. What name should I book it under?']}
+  pend='Tomorrow · 3:00 PM';return ['check_calendar_availability()','I have tomorrow at <b>11:00 AM</b> and <b>3:00 PM</b>. Send your name (and a time if you prefer).']}
+ if(/hour|open|policy|cancel/.test(l))return ['search_knowledge_base("policies")','We\u2019re open <b>Mon–Sat, 9 AM–7 PM</b>, and I take bookings 24/7. Cancel or reschedule free up to 12 hours before.'];
+ if(/price|cost|service|offer/.test(l))return ['query_service_catalog()','• <b>Strategy session:</b> $75 (45 min)<br>• <b>Implementation package:</b> from $450<br>• <b>Monthly retainer:</b> $300<br>Shall I reserve a slot?'];
+ return [null,'I can share prices, hours and policies, or book you in. Try "Book for Chris tomorrow at 2 PM".']}
+function send(t){t=t.trim();if(!t)return;add('u',esc(t));$('ci').value='';setTimeout(function(){var r=reply(t);add('b',r[1],r[0])},380)}
+$('cf').onsubmit=function(e){e.preventDefault();send($('ci').value)};
+setMode('r');
+
+/* Contact */
+$('cp').onclick=function(){var b=$('cp'),em='moizaman898@gmail.com';
+ function ok(){b.textContent='Copied';setTimeout(function(){b.textContent='Copy'},1800)}
+ if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(em).then(ok,function(){b.textContent='Select above'})}else{b.textContent='Select above'}};
+$('af').onsubmit=function(e){e.preventDefault();
+ var s=$('s').value,n=$('n').value.trim();
+ var body='Name: '+n+'\nEmail: '+$('e').value.trim()+'\nWebsite: '+($('w').value.trim()||'—')+'\nFocus: '+s+'\n\nDetails:\n'+$('d').value.trim();
+ location.href='mailto:moizaman898@gmail.com?subject='+encodeURIComponent('Workflow audit: '+s+' — '+n)+'&body='+encodeURIComponent(body)};
+</script>
+</body>
+</html>
