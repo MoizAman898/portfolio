@@ -182,7 +182,8 @@ footer .w{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
   <div>
     <span class="mono tag">Get in touch</span><h2>Ready to automate a workflow?</h2>
     <p class="sub">Share your website or describe a repetitive process. I will send back a clear technical recommendation.</p>
-    <div class="cl"><span>moizaman898@gmail.com</span><button class="btn o s" id="cp">Copy</button></div>
+    <div class="cl"><span id="em"></span><button class="btn o s" id="cp">Copy</button></div>
+    <a class="cl" id="wa" href="#" target="_blank" rel="noopener" style="display:none"><span>WhatsApp: chat directly</span><span>↗</span></a>
     <a class="cl" href="https://www.linkedin.com/in/moiz-aman" target="_blank" rel="noopener"><span>linkedin.com/in/moiz-aman</span><span>↗</span></a>
     <a class="cl" href="https://github.com/MoizAman898" target="_blank" rel="noopener"><span>github.com/MoizAman898</span><span>↗</span></a>
     <div class="cl"><span>Lahore, Pakistan · working with clients worldwide</span></div>
@@ -194,8 +195,8 @@ footer .w{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
       <div class="fg"><div><label for="w">Website</label><input id="w" type="url" placeholder="https://"></div>
       <div><label for="s">What to automate</label><select id="s"><option>Website AI Receptionist / Booking</option><option>WhatsApp &amp; Instagram Lead Agent</option><option>Voice AI Agent</option><option>RAG Knowledge Assistant</option><option>E-Commerce Support Agent</option><option>Outreach &amp; Research Automation</option><option>Custom workflow</option></select></div></div>
       <div><label for="d">Details *</label><textarea id="d" rows="4" required placeholder="Where do leads get stuck? What takes your team the most time?"></textarea></div>
-      <button class="btn" type="submit">Open email with my request →</button>
-      <p class="note" style="margin:0">This opens your email app with the details pre-filled. Nothing is stored on this page.</p>
+      <button class="btn" type="submit" id="sb">Send my request →</button>
+      <p class="note" id="fs" style="margin:0" aria-live="polite">I usually reply within 24 hours.</p>
     </form>
   </div>
 </div></div></section>
@@ -265,13 +266,24 @@ $('cf').onsubmit=function(e){e.preventDefault();send($('ci').value)};
 setMode('r');
 
 /* Contact */
-$('cp').onclick=function(){var b=$('cp'),em='moizaman898@gmail.com';
+/* ===== EDIT THESE 3 VALUES ===== wa = number with country code, no + or spaces (e.g. 923001234567); key = Web3Forms access key */
+var CFG={email:'sheikhmoiz898@gmail.com',wa:'923296978595',key:'5bba0374-4452-4a0b-a86a-b932beb5df37'};
+$('em').textContent=CFG.email;
+if(CFG.wa){$('wa').href='https://wa.me/'+CFG.wa+'?text='+encodeURIComponent('Hi Moiz, I found your portfolio and want to discuss an AI automation.');$('wa').style.display='flex'}
+$('cp').onclick=function(){var b=$('cp'),em=CFG.email;
  function ok(){b.textContent='Copied';setTimeout(function(){b.textContent='Copy'},1800)}
  if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(em).then(ok,function(){b.textContent='Select above'})}else{b.textContent='Select above'}};
 $('af').onsubmit=function(e){e.preventDefault();
  var s=$('s').value,n=$('n').value.trim();
  var body='Name: '+n+'\nEmail: '+$('e').value.trim()+'\nWebsite: '+($('w').value.trim()||'—')+'\nFocus: '+s+'\n\nDetails:\n'+$('d').value.trim();
- location.href='mailto:moizaman898@gmail.com?subject='+encodeURIComponent('Workflow audit: '+s+' — '+n)+'&body='+encodeURIComponent(body)};
+ var subj='Workflow audit: '+s+' — '+n;
+ function viaMail(){location.href='mailto:'+CFG.email+'?subject='+encodeURIComponent(subj)+'&body='+encodeURIComponent(body)}
+ if(!CFG.key){viaMail();return}
+ var sb=$('sb'),fs=$('fs');sb.disabled=true;sb.textContent='Sending…';
+ fetch('https://api.web3forms.com/submit',{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},body:JSON.stringify({access_key:CFG.key,subject:subj,name:n,email:$('e').value.trim(),message:body})})
+ .then(function(r){return r.json()}).then(function(j){if(!j.success)throw 0;$('af').reset();fs.textContent='Thanks '+n+', your request is in. I will reply within 24 hours.'})
+ .catch(function(){fs.textContent='Could not send. Opening your email app instead.';viaMail()})
+ .finally(function(){sb.disabled=false;sb.textContent='Send my request →'})};
 </script>
 </body>
 </html>
