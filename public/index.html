@@ -94,12 +94,22 @@ footer{padding:32px 0;border-top:1px solid var(--line);color:var(--mute);font-si
 footer .w{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
 .note{font-size:12px;color:var(--mute);margin-top:10px}
 @media(max-width:860px){.nav nav{display:none}.demo,.contact,.fg{grid-template-columns:1fr}.hero{padding-top:48px}section{padding:52px 0}}
+.price{font:800 32px 'Plus Jakarta Sans',Inter,system-ui,sans-serif;letter-spacing:-.01em}.price small{font:500 14px Inter;color:var(--mute)}
+.plan{gap:14px}.plan.pop{border-color:var(--brand);box-shadow:0 0 0 1px var(--brand)}
+.badge{font:600 11px 'JetBrains Mono',monospace;background:var(--brand);color:#fff;padding:4px 10px;border-radius:99px;width:fit-content}
+.ft{list-style:none;margin:0;padding:0;display:grid;gap:8px;font-size:14.5px;color:var(--mute)}
+.ft li{padding-left:22px;position:relative}.ft li::before{content:"\2713";position:absolute;left:0;color:var(--ok);font-weight:700}
+.pl{border-top:1px solid var(--line);padding-top:12px;font-size:14px}.pl b{display:block;font:700 22px 'Plus Jakarta Sans',Inter,system-ui,sans-serif}.pl span{color:var(--mute)}
+.bill{display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));margin-top:18px}
+#pdlg{max-height:92vh;overflow:auto}#pdlg h3{font-family:'Plus Jakarta Sans',Inter,sans-serif}
+.chk{display:flex;flex-wrap:wrap;gap:8px 16px;font-size:14px}.chk label{display:flex;align-items:center;gap:8px;margin:0;font-size:14px;font-weight:500;text-transform:none;letter-spacing:0}.chk input{width:auto}
+.pbtn{font-family:inherit}
 </style>
 </head>
 <body>
 <header><div class="w nav">
   <a href="#" class="logo"><i>M</i><span>Moiz Aman</span></a>
-  <nav><a href="#services">Services</a><a href="#demo">Live Demo</a><a href="#projects">Projects</a><a href="#process">Process</a><a href="#stack">Stack</a></nav>
+  <nav><a href="#services">Services</a><a href="#demo">Live Demo</a><a href="#projects">Projects</a><a href="#process">Process</a><a href="#pricing">Pricing</a><a href="#stack">Stack</a></nav>
   <a href="#contact" class="btn s">Free Workflow Audit</a>
 </div></header>
 
@@ -168,7 +178,38 @@ footer .w{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
   </div>
 </div></section>
 
-<section id="stack"><div class="w">
+<section id="pricing"><div class="w">
+  <span class="mono tag">Pricing &amp; billing</span><h2>Simple pricing, no surprise bills</h2>
+  <p class="sub">One setup fee to build your agent, then one flat monthly fee. Hosting, AI usage and maintenance are included, so you always know what you are paying for.</p>
+  <div class="grid">
+    <div class="card plan"><h3>Starter</h3><p>For small shops that want an agent answering FAQs on the website.</p>
+      <div class="pl"><b>From PKR 40,000</b><span>one-time setup</span></div>
+      <div class="pl"><b>PKR 15,000 <small>/ month</small></b><span>up to 500 conversations</span></div>
+      <ul class="ft"><li>Website chat widget</li><li>FAQs, policies and product info</li><li>Email support</li></ul>
+      <button type="button" class="btn o pbtn" data-plan="Starter" data-setup="From PKR 40,000 setup" data-monthly="PKR 15,000 / month" data-cap="up to 500 conversations">Get started</button></div>
+    <div class="card plan pop"><span class="badge">Most popular</span><h3>Growth</h3><p>For stores that want the agent to help with orders and capture leads.</p>
+      <div class="pl"><b>From PKR 80,000</b><span>one-time setup</span></div>
+      <div class="pl"><b>PKR 30,000 <small>/ month</small></b><span>up to 1,000 conversations</span></div>
+      <ul class="ft"><li>Everything in Starter</li><li>Order status via Shopify / WooCommerce</li><li>Lead capture and monthly report</li><li>Email and chat support</li></ul>
+      <button type="button" class="btn pbtn" data-plan="Growth" data-setup="From PKR 80,000 setup" data-monthly="PKR 30,000 / month" data-cap="up to 1,000 conversations">Get started</button></div>
+    <div class="card plan"><h3>Pro</h3><p>For growing brands that need custom workflows and WhatsApp.</p>
+      <div class="pl"><b>From PKR 150,000</b><span>one-time setup</span></div>
+      <div class="pl"><b>From PKR 60,000 <small>/ month</small></b><span>up to 2,000 conversations</span></div>
+      <ul class="ft"><li>Everything in Growth</li><li>WhatsApp channel</li><li>Custom workflows and integrations</li><li>Human approval for sensitive actions</li><li>Priority support</li></ul>
+      <button type="button" class="btn o pbtn" data-plan="Pro" data-setup="From PKR 150,000 setup" data-monthly="From PKR 60,000 / month" data-cap="up to 2,000 conversations">Talk to me</button></div>
+  </div>
+  <div class="bill">
+    <div class="card"><h3>What is included in every plan</h3>
+      <ul class="ft"><li>Agent built around your business and trained on your own content</li><li>Chat widget installed on your site with one line of code</li><li>Secure cloud hosting and uptime monitoring</li><li>AI usage within your plan limit</li><li>Bug fixes, updates and prompt tuning</li><li>Monthly usage summary</li></ul></div>
+    <div class="card"><h3>How billing works</h3>
+      <ul class="ft"><li>50% of the setup fee to start, 50% when the agent goes live</li><li>Monthly fee is billed in advance</li><li>Extra conversations beyond your limit are billed at PKR 40 each, or you can move up a plan</li><li>3-month minimum, cancel any time after that</li><li>Pay by bank transfer, Easypaisa or JazzCash</li></ul></div>
+    <div class="card"><h3>Add-ons and pilot</h3>
+      <ul class="ft"><li>WhatsApp channel, quoted separately</li><li>Extra integration, quoted separately</li><li>Dedicated deployment on your own server for larger brands</li><li>Not sure yet? Start with a 14-day paid pilot</li></ul>
+      <p class="note" style="margin-top:auto">Prices are starting points. After a free workflow audit you get one fixed quote for your exact scope.</p></div>
+  </div>
+</div></section>
+
+<section id="stack" class="alt"><div class="w">
   <span class="mono tag">Stack</span><h2>Tools I build with</h2>
   <p class="sub">Production AI needs clean data, reliable tool calls and solid deployment, not just a prompt.</p>
   <div class="grid">
@@ -202,6 +243,31 @@ footer .w{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
 </div></div></section>
 
 <footer><div class="w"><span>© 2026 Moiz Aman · Agentic AI Engineer</span><span><a href="https://www.linkedin.com/in/moiz-aman" target="_blank" rel="noopener">LinkedIn</a> · <a href="https://github.com/MoizAman898" target="_blank" rel="noopener">GitHub</a></span></div></footer>
+
+<dialog id="pdlg" aria-labelledby="pt">
+<form id="pf" style="display:grid;gap:14px" novalidate>
+  <div><span class="st proto">Plan request</span>
+  <h3 id="pt" style="font-size:22px;margin:10px 0 4px"></h3>
+  <p id="ps" style="margin:0;color:var(--mute);font-size:14px"></p></div>
+  <div class="fg"><div><label for="pn">Your name *</label><input id="pn" autocomplete="name" required></div><div><label for="pb">Brand / business *</label><input id="pb" autocomplete="organization" required></div></div>
+  <div class="fg"><div><label for="pe">Email *</label><input id="pe" type="email" autocomplete="email" required></div><div><label for="pp">WhatsApp number *</label><input id="pp" type="tel" inputmode="tel" autocomplete="tel" placeholder="03XX XXXXXXX" required></div></div>
+  <div class="fg"><div><label for="pw">Website *</label><input id="pw" inputmode="url" autocomplete="url" placeholder="yourbrand.pk" required></div>
+  <div><label for="pl">Website platform</label><select id="pl"><option>Shopify</option><option>WooCommerce</option><option>WordPress</option><option>Wix / Squarespace / Webflow</option><option>Custom-coded</option><option>Not sure</option></select></div></div>
+  <div class="fg"><div><label for="pgoal">Main goal</label><select id="pgoal"><option>Answer FAQs and policies</option><option>Order status and tracking</option><option>Capture leads</option><option>Book appointments</option><option>Something else</option></select></div>
+  <div><label for="pv">Customer chats per month</label><select id="pv"><option>Under 200</option><option>200 to 500</option><option>500 to 1,000</option><option>1,000 or more</option><option>Not sure</option></select></div></div>
+  <div><label>Interested in add-ons</label><div class="chk"><label><input type="checkbox" name="ad" value="WhatsApp channel"> WhatsApp channel</label><label><input type="checkbox" name="ad" value="Extra integration"> Extra integration</label></div></div>
+  <div><label for="pm">Anything I should know?</label><textarea id="pm" rows="3" placeholder="Optional: what questions do customers ask most?"></textarea></div>
+  <input type="checkbox" id="pbot" tabindex="-1" autocomplete="off" style="display:none" aria-hidden="true">
+  <div class="row" style="justify-content:flex-end"><button type="button" class="btn o s" id="pcl">Cancel</button><button class="btn s" type="submit" id="psb">Send request →</button></div>
+  <p class="note" id="pfs" style="margin:0" aria-live="polite">No payment now. I review your details and reply within 24 hours with a fixed quote.</p>
+</form>
+<div id="pok" style="display:none">
+  <span class="st live">Request received</span>
+  <h3 style="font-size:22px;margin:10px 0">Thanks <span id="pkn"></span>, I have your details.</h3>
+  <p style="color:var(--mute);margin:0 0 16px">I will review your <b id="pkp"></b> plan request and reply within 24 hours. If you want to talk right away, message me on WhatsApp.</p>
+  <div class="row" style="justify-content:flex-end"><button type="button" class="btn o s" id="pc2">Close</button><a class="btn s" id="pkw" href="#" target="_blank" rel="noopener">Message on WhatsApp ↗</a></div>
+</div>
+</dialog>
 
 <dialog id="dlg"><span class="st proto" id="db1"></span><h3 id="dt" style="font-size:22px;margin:10px 0"></h3>
 <p style="margin:0 0 6px"><b>Problem:</b> <span id="dp" style="color:var(--mute)"></span></p>
@@ -284,6 +350,40 @@ $('af').onsubmit=function(e){e.preventDefault();
  .then(function(r){return r.json()}).then(function(j){if(!j.success)throw 0;$('af').reset();fs.textContent='Thanks '+n+', your request is in. I will reply within 24 hours.'})
  .catch(function(){fs.textContent='Could not send. Opening your email app instead.';viaMail()})
  .finally(function(){sb.disabled=false;sb.textContent='Send my request →'})};
+
+/* Plan request */
+(function(){
+var pd=$('pdlg'),cur=null;
+function openPlan(d){
+ if(typeof pd.showModal!=='function'){location.hash='contact';return}
+ cur=d;$('pt').textContent=d.plan+' plan';$('ps').textContent=d.setup+' · '+d.monthly+' · '+d.cap;
+ $('pf').style.display='grid';$('pok').style.display='none';
+ $('pfs').textContent='No payment now. I review your details and reply within 24 hours with a fixed quote.';
+ pd.showModal()}
+Array.prototype.forEach.call(document.querySelectorAll('.pbtn'),function(b){b.onclick=function(){openPlan({plan:b.getAttribute('data-plan'),setup:b.getAttribute('data-setup'),monthly:b.getAttribute('data-monthly'),cap:b.getAttribute('data-cap')})}});
+$('pcl').onclick=$('pc2').onclick=function(){pd.close()};
+pd.addEventListener('click',function(e){if(e.target===pd)pd.close()});
+$('pf').onsubmit=function(e){e.preventDefault();
+ if(!cur||$('pbot').checked)return;
+ var fs=$('pfs'),n=$('pn').value.trim(),br=$('pb').value.trim(),em=$('pe').value.trim(),ph=$('pp').value.trim(),w=$('pw').value.trim();
+ if(!n||!br||!em||!ph||!w){fs.textContent='Please fill all fields marked with *.';return}
+ if(!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(em)){fs.textContent='Please enter a valid email address.';return}
+ if(ph.replace(/\D/g,'').length<10){fs.textContent='Please enter a valid WhatsApp number.';return}
+ if(!/^https?:\/\//i.test(w))w='https://'+w;
+ var ad=[];Array.prototype.forEach.call(document.querySelectorAll('input[name=ad]:checked'),function(c){ad.push(c.value)});
+ var body='PLAN: '+cur.plan+'\n'+cur.setup+' · '+cur.monthly+' · '+cur.cap+'\n\nName: '+n+'\nBrand: '+br+'\nEmail: '+em+'\nWhatsApp: '+ph+'\nWebsite: '+w+'\nPlatform: '+$('pl').value+'\nMain goal: '+$('pgoal').value+'\nChats per month: '+$('pv').value+'\nAdd-ons: '+(ad.length?ad.join(', '):'none')+'\n\nNotes:\n'+($('pm').value.trim()||'—');
+ var subj='New plan request: '+cur.plan+' — '+br+' ('+n+')';
+ function done(){$('pkn').textContent=n;$('pkp').textContent=cur.plan;
+  $('pkw').href='https://wa.me/'+CFG.wa+'?text='+encodeURIComponent('Hi Moiz, I just sent a '+cur.plan+' plan request for '+br+'.');
+  $('pf').reset();$('pf').style.display='none';$('pok').style.display='block'}
+ function viaMail(){location.href='mailto:'+CFG.email+'?subject='+encodeURIComponent(subj)+'&body='+encodeURIComponent(body)}
+ if(!CFG.key){viaMail();return}
+ var sb=$('psb');sb.disabled=true;sb.textContent='Sending…';
+ fetch('https://api.web3forms.com/submit',{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},body:JSON.stringify({access_key:CFG.key,subject:subj,name:n,email:em,message:body})})
+ .then(function(r){return r.json()}).then(function(j){if(!j.success)throw 0;done()})
+ .catch(function(){fs.textContent='Could not send. Opening your email app instead.';viaMail()})
+ .finally(function(){sb.disabled=false;sb.textContent='Send request →'})};
+})();
 </script>
 </body>
 </html>
